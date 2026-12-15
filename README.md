@@ -1,10 +1,16 @@
 # Hi 👋, I'm Nikhil Gupta
 A passionate B.Tech student || 3rd year
+
 I'm currently learning: Artificial Intelligence & Machine Learning
+
 I'm looking to collaborate on: Web development and web dev projects
+
 Ask me about: Collaboration. Tech Support
+
 How to reach me: nikhilgupta0727@gmail.com
+
 Pronouns: Nikhil Gupta
+
 Fun fact: I Love Tech and Tech Love Me
 
 ## 🌐 Socials:
