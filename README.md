@@ -1,5 +1,11 @@
 # Hi 👋, I'm Nikhil Gupta
 A passionate B.Tech student || 3rd year
+I'm currently learning: Artificial Intelligence & Machine Learning
+I'm looking to collaborate on: Web development and web dev projects
+Ask me about: Collaboration. Tech Support
+How to reach me: nikhilgupta0727@gmail.com
+Pronouns: Nikhil Gupta
+Fun fact: I Love Tech and Tech Love Me
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/nikhil.gupta.void)  [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@niksedits4u) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nikhilgupta0727@gmail.com) 
